@@ -1,3 +1,7 @@
+## Table of Contents
+1. [Introduction](#introduction)
+2. [Bottom Navigation Bar](#bottom-navigation-bar)
+
 ## Introduction
 The `First Page` file is used to create features that do not affect the `Home`, `ID`, `Orgs`, `Map`, and `User` pages directly. 
 ## Bottom Navigation Bar
