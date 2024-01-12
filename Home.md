@@ -1,8 +1,8 @@
 Welcome to Tech Connect's Wiki!
 
-Creators:
-- Michael Hebert,
-- Lawson Peters
-- Nicholas Landry
-- Ryan Erbelding
-- Elena Simon
+## Contributors
+- [Elena Simon](https://github.com/elenasimon0409)
+- [Lawson Peters](https://github.com/lawsonpeters12)
+- [Michael Hebert](https://github.com/MickHebert)
+- [Nick Landry](https://github.com/nicklandryy)
+- [Ryan Erbelding](https://github.com/ryanerbelding)
