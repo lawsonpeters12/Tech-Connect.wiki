@@ -6,3 +6,5 @@ The `Bottom Navigation Bar` is a built in material widget in Flutter that allows
 Within the `build` function for the widget, the icons are declared and labeled. This is important because without the First Page file all the icons and pages would have to be declared in each file separately. 
 
 When an `icon` is selected, its corresponding text will appear. 
+
+<img width="778" alt="image" src="https://github.com/lawsonpeters12/The-Biggest-Dogs/assets/118309614/f0e75911-252c-43b8-a02f-f0eadc9daadb">
