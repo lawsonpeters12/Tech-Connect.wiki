@@ -1,1 +1,2 @@
-Orgs Documentation
+## Creation
+To create this page, a class for `OrgsPage` was created as a `Stateless Widget` and its scaffold was returned with simple text `Orgs Page` and color to differentiate the different pages from one another. 
