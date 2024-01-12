@@ -1,1 +1,2 @@
-ID Page Documentation
+## Creation
+To create this page, a class for `IDPage` was created as a `Stateless Widget` and its scaffold was returned with simple text `ID Page` and color to differentiate the different pages from one another. 
