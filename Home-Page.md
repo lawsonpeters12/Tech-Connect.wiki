@@ -1,8 +1,9 @@
 ## Table of Contents
-1. [Creation](#creation)
-2. [User Guide](#user-guide)
-3. [Academic Calendar](#academic-calendar)
-4. [Chat Button](#chat-button)
+1. [Introduction] (#introduction)
+2. [Creation](#creation)
+3. [User Guide](#user-guide)
+4. [Academic Calendar](#academic-calendar)
+5. [Chat Button](#chat-button)
 
 ## Introduction
 Home Page contains the app logo, space for the academic calendar, chat space. 
