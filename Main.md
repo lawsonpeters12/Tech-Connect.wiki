@@ -3,7 +3,8 @@
 2. [Bottom Navigation Bar](#bottom-navigation-bar)
 
 ## Introduction
-The `First Page` file is used to create features that do not affect the `Home`, `ID`, `Orgs`, `Map`, and `User` pages directly. 
+The `First Page` file is used to create features that do not affect the `Home`, `ID`, `Orgs`, `Map`, and `User` pages directly. Main holds the pages within itself so that any functional changes done to the overall does not affect the five main pages.
+
 ## Bottom Navigation Bar
 The `Bottom Navigation Bar` is a built in material widget in Flutter that allows for navigation between multiple pages. 
 
