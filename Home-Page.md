@@ -1,5 +1,5 @@
 ## Table of Contents
-1. [Introduction] (#introduction)
+1. [Introduction](#introduction)
 2. [Creation](#creation)
 3. [User Guide](#user-guide)
 4. [Academic Calendar](#academic-calendar)
