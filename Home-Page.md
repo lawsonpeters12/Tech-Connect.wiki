@@ -1,2 +1,2 @@
 ## Creation
-To create this page, a class for `HomePage` was created as a `Stateless Widget` and its scaffold was returned with simple text and color to differentiate the different pages from one another. 
+To create this page, a class for `HomePage` was created as a `Stateless Widget` and its scaffold was returned with simple text `Home Page` and color to differentiate the different pages from one another. 
