@@ -32,4 +32,4 @@ Once the user has input all of their information, the data will be passed to the
 ![image](https://github.com/lawsonpeters12/The-Biggest-Dogs/assets/42976479/4ade41b3-708c-4f11-ba79-31bb1adc54fc)
 
 ## Firebase Authentication
-Google's Firebase platform is used to provide the backend database for Tech Connect. Since Flutter is also maintained by Google, Firebase integration was very easy. User information, including email and user ID, are stored and visible to administrators of the database. User passwords are NOT shown to administrators. In the future, 3rd party support can be added for logging in and authentication. 
+Google's Firebase platform is used to provide the backend database for Tech Connect. Since Flutter is also made by Google, Firebase integration was very easy. User information, including email and user ID, are stored and visible to administrators of the database. User passwords are NOT shown to administrators. Users can be deleted or updated from the Firebase interface. In the future, 3rd party support can be added for logging in and authentication with the goal of connecting Tech Connect with Louisiana Tech's CAS. 
