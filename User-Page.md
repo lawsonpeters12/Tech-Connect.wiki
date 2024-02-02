@@ -22,3 +22,4 @@ In the `Edit Profile` page, the user can change their information as needed and 
 The User info will be saved and reloaded on the user page when saved.
 
 ## Features
+Features include: displaying student information, ability to edit student information, and ability to save student information.
