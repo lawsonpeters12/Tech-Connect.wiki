@@ -10,4 +10,6 @@ The friends page allows users to see their friends and their requests and search
 Located on the Friend Page is a `TabBar` below the `AppBar`. The TabBar toggles between the user's friends and their friend request.
 
 <img width="773" alt="image" src="https://github.com/lawsonpeters12/Tech-Connect/assets/118309614/02d182a7-b120-4fc1-9e99-b785ef8bcbcf">
+
 ## Search Bar
+To navigate to the search bar, the user must press the magnifying glass in the top right corner. The app will take them to a page with a search bar located in the AppBar and list the users below. To find a specific user, their email must be typed in and the corresponding user will show.
