@@ -3,7 +3,12 @@
 2. [User Guide](#user-guide)
 
 ## Creation
-To create this page, a class for `ChatPage` was created as a `Stateless Widget` and its scaffold was returned with a 'Campus Chat' ``appBar``, a ``TextField`` where users can submit messages, and widgets for every message that has been sent. When a user submits a message to the chat, it gets sent to the Firestore ``messages`` collection. The backend stores each message's text, information about the sender, and the timestamp of when it was sent. A ``StreamBuilder`` is used for displaying the chat messages in reverse chronological order. The email of the user and timestamp are displayed next to chat messages.
+The `ChatPage` consists of an ``appBar``, a ``StreamBuilder``, and a ``TextField``. The ``appBar`` consists of a menu icon that allows the user to choose what `Chat Topic` they want to chat in, as well as the title of the current chat. The ``StreamBuilder`` displays texts and images that that are stored in the Firestore ``messages`` collection in reverse chronological order. Firestore stores the content of every message, the user who sent it, the timestamp it was sent, `Chat Topic` it was sent in, and whether it is is an image or text. The ``TextField`` allows users to type and send messages. There is also a camera button, which allows to user to send messages. The popup allows the user to take a picture or choose from gallery.
+![](https://imgur.com/a/JqR2UDl)
+
+![](https://imgur.com/a/gyxhlCx)
+
+
 
 
 ## User Guide
