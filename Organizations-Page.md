@@ -3,3 +3,9 @@ The `Organizations and Events` page allows the user to view and request to join 
 
 ## Creation
 To create this page, a class for `OrgsPage` was created as a `Stateless Widget` and its scaffold was returned with simple text `Orgs Page` and color to differentiate the different pages from one another. 
+
+## All Organizations
+
+## My Organizations
+
+###Joining an Organization
