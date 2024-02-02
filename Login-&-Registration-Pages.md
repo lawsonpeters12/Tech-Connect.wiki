@@ -12,7 +12,7 @@ Tech Connect allows users to create and login to their accounts with an email an
 
 The first page the user sees is the login page. Before access to the app is granted, a user must first login to their created account or create one. Whenever the user inputs their account information and then taps the "Login" button, they will be able to access Tech Connect. If the user so chooses, they can login via Google by tapping the "Sign-in with Google" option at the bottom of the login page.
 
-![image](https://github.com/lawsonpeters12/The-Biggest-Dogs/assets/42976479/23b955cf-b97b-40b2-a6dc-29cd81077d91)
+![image](https://github.com/lawsonpeters12/Tech-Connect/assets/42976479/f77254e6-4b17-4229-bdff-311c6492b44d)
 
 
 ### Creating account
