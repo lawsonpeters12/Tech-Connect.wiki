@@ -14,8 +14,7 @@ From here, the user can see their Picture, Name, Major, Email, Bio, and Friends.
 
 In the `Edit Profile` page, the user can change their information as needed and click the save button upon completion.
 
-
-![image](https://github.com/lawsonpeters12/Tech-Connect/assets/77171786/3de339dc-36ba-493e-9ff6-3e0831f51cc3)
+![Screenshot 2024-02-02 1259572](https://github.com/lawsonpeters12/Tech-Connect/assets/77171786/6a5545eb-22d0-44af-8752-c7136e0d5f93)
 
 
 The User info will be saved and reloaded on the user page when saved.
