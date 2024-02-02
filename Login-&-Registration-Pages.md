@@ -5,11 +5,12 @@ Tech Connect allows users to create and login to their accounts with an email an
 ## Table of Contents
 1. [Logging In](#logging-in)
 2. [Account Creation](#account-creation)
-3. [Firebase Authentication](#firebase-authentication)
+3. [Resetting Password](#resetting-password)
+4. [Firebase Authentication](#firebase-authentication)
 
 ## Logging In
 
-The first page the user sees is the login page. Before access to the app is granted, a user must first login to their created account or create one. Whenever the user inputs their account information and then taps the "Login" button, they will be able to access Tech Connect.
+The first page the user sees is the login page. Before access to the app is granted, a user must first login to their created account or create one. Whenever the user inputs their account information and then taps the "Login" button, they will be able to access Tech Connect. If the user so chooses, they can login via Google by tapping the "Sign-in with Google" option at the bottom of the login page.
 
 ![image](https://github.com/lawsonpeters12/The-Biggest-Dogs/assets/42976479/23b955cf-b97b-40b2-a6dc-29cd81077d91)
 
@@ -30,6 +31,10 @@ If the user does not have an account, they can create an account by going to the
 Once the user has input all of their information, the data will be passed to the Firebase backend service for authentication. If the information is not valid (bad email, password and confirm password do not match, weak password), the user will be given an error message pop-up on their screen.
 
 ![image](https://github.com/lawsonpeters12/The-Biggest-Dogs/assets/42976479/4ade41b3-708c-4f11-ba79-31bb1adc54fc)
+
+## Resetting Password
+If a user were to forget their password, they can access a password reset option by tapping on the option on the login page. This option will allow the user to type in their email and receive a link to reset their password. This function is handled by Firebase, and, as such, their password will be updated in the cloud immediately.
+
 
 ## Firebase Authentication
 Google's Firebase platform is used to provide the backend database for Tech Connect. Since Flutter is also made by Google, Firebase integration was very easy. User information, including email and user ID, are stored and visible to administrators of the database. User passwords are NOT shown to administrators. Users can be deleted or updated from the Firebase interface. In the future, 3rd party support can be added for logging in and authentication with the goal of connecting Tech Connect with Louisiana Tech's CAS. 
