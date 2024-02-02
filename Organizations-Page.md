@@ -2,10 +2,14 @@
 The `Organizations and Events` page allows the user to view and request to join Louisiana Tech, on-campus organizations. The `All Organizations` button gives the user a list of all on campus organizations along with a button to request to join an organization. The request will be sent to the members of the organization with appropriate access to accept new members. `My Organizations` allows the user to view organizations they have joined as well as chatroom access to other club members within each organization. 
 
 ## Creation
-To create this page, a class for `OrgsPage` was created as a `Stateless Widget` and its scaffold was returned with simple text `Orgs Page` and color to differentiate the different pages from one another. 
+To create this page, a class for `OrgsPage` was created as a `Stateful Widget` and its scaffold was returned with simple text `Orgs Page` and color to differentiate the different pages from one another. 
 
 ## All Organizations
+Upon clicking the 'All Organizations' 'Button', the user will be routed to a page containing a list that displays the name of every on-campus organization at Louisiana Tech. The user may select any club on the list to bring them to that organization's 'Home Page'. From the 'Home Page' the user can either request to join the organization, view the active members in the organization. Accepted members of clubs may view and use the inter-organizational chat to message other organization members. 
 
 ## My Organizations
+Upon clicking the 'My Organizations' 'Button', the user will be routed to a page containing a list that displays the name of every on-campus organization that they have been accepted to. From this page the user can quickly navigate to their organization 'Home Pages'.
 
 ### Joining an Organization
+To join an organization, the user must send a request through the organization's 'Home Page'. The user can click the 'Request Join' 'Button' on the organization 'Home Page' to send a request to a member of the organization with 'Admin' or adequate 'Leadership Roles' within the organization. Upon acceptance from the organization leader, the organization's 'Home Page' link will appear in the user's 'My Organizations' tab.
+
