@@ -7,10 +7,9 @@ The `User Page` can be found by clicking the user icon at the bottom left of the
 ![image](https://github.com/lawsonpeters12/Tech-Connect/assets/77171786/75e53eb3-6e93-4f71-b218-bb9ad552d363)
 
 
-From here, the user can see their Picture, Name, Major, Email, Bio, and Friends. By clicking the profile picture, the user can navigate to the `Edit Profile` page. 
-
-
-![image](https://github.com/lawsonpeters12/Tech-Connect/assets/77171786/1df01f3c-5085-47a4-a687-433429f51840)
+From here, the user can see their Picture, Name, Major, Email, Bio, and Friends. By clicking the profile picture, the user can navigate to the `Edit Profile` page.
+ 
+![Screenshot 2024-02-02 1255282](https://github.com/lawsonpeters12/Tech-Connect/assets/77171786/ff8b8a96-2533-4c81-9367-f7e4a6115a5f)
 
 
 In the `Edit Profile` page, the user can change their information as needed and click the save button upon completion.
