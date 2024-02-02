@@ -13,9 +13,13 @@ To create this page, a class for `HomePage` was created as a `Stateless Widget` 
 
 ## User Guide
 To navigate to the `Info Page`, use the center info icon at the bottom. 
+
 ![image](https://github.com/lawsonpeters12/Tech-Connect/assets/77171786/7a5e2ddc-e660-4a18-ac2b-86a9b54c72d7)
 
+
 You can then navigate to the Alerts tab by clicking the exclamation point icon at the top right of the page
+
+
 ![image](https://github.com/lawsonpeters12/Tech-Connect/assets/77171786/5c16734a-5b89-4169-a91c-c59455ae35e0)
 
 
