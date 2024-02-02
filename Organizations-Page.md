@@ -8,4 +8,4 @@ To create this page, a class for `OrgsPage` was created as a `Stateless Widget` 
 
 ## My Organizations
 
-###Joining an Organization
+### Joining an Organization
