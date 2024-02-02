@@ -13,3 +13,5 @@ Located on the Friend Page is a `TabBar` below the `AppBar`. The TabBar toggles 
 
 ## Search Bar
 To navigate to the search bar, the user must press the magnifying glass in the top right corner. The app will take them to a page with a search bar located in the AppBar and list the users below. To find a specific user, their email must be typed in and the corresponding user will show.
+
+<img width="776" alt="image" src="https://github.com/lawsonpeters12/Tech-Connect/assets/118309614/e237a9ed-3765-4cbd-8db3-38b1df468fb7">
