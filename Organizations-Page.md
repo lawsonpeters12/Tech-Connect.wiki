@@ -11,5 +11,6 @@ Upon clicking the 'All Organizations' 'Button', the user will be routed to a pag
 Upon clicking the 'My Organizations' 'Button', the user will be routed to a page containing a list that displays the name of every on-campus organization that they have been accepted to. From this page the user can quickly navigate to their organization 'Home Pages'.
 
 ### Joining an Organization
-To join an organization, the user must send a request through the organization's 'Home Page'. The user can click the 'Request Join' 'Button' on the organization 'Home Page' to send a request to a member of the organization with 'Admin' or adequate 'Leadership Roles' within the organization. Upon acceptance from the organization leader, the organization's 'Home Page' link will appear in the user's 'My Organizations' tab.
+To join an organization, the user must send a request through the organization's 'Home Page'. The user can click the 'Request Join' 'Button' on the organization 'Home Page' to send a request to a member of the organization with 'Admin' or adequate 'Leadership Roles' within the organization. The user will be sent a message upon either request response. Upon acceptance from the organization leader, the organization's 'Home Page' link will appear in the user's 'My Organizations' tab. Upon rejection the user will be sent a rejection message. 
+
 
