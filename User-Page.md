@@ -30,4 +30,7 @@ The user can logout by tapping the logout icon in the top right of the page. Thi
 To toggle between "Tech" and "Dawg" mode, the user can tap on the `slide toggle` button next to the logout button on the top right of the page. This will switch between the two color modes.
 
 ### Student ID
-To access the Student ID, the user will tap the credit card button on the top right of the `User Page`. This will bring up their Student ID. 
+To access the Student ID, the user will tap the credit card button on the top right of the `User Page`. This will bring up their Student ID.
+
+### ADD Friend Button
+To request adding someone to the user's friends list, there is an `Add Friend` button that is present underneath the user's profile information. 
