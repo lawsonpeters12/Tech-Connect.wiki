@@ -5,12 +5,12 @@ The `Organizations and Events` page allows the user to view and request to join 
 To create this page, a class for `OrgsPage` was created as a `Stateful Widget` and its scaffold was returned with simple text `Orgs Page` and color to differentiate the different pages from one another. 
 
 ## All Organizations
-Upon clicking the 'All Organizations' 'Button', the user will be routed to a page containing a list that displays the name of every on-campus organization at Louisiana Tech. The user may select any club on the list to bring them to that organization's 'Home Page'. From the 'Home Page' the user can either request to join the organization, view the active members in the organization. Accepted members of clubs may view and use the inter-organizational chat to message other organization members. 
+Upon clicking the `All Organizations` `Button`, the user will be routed to a page containing a list that displays the name of every on-campus organization at Louisiana Tech. The user may select any club on the list to bring them to that organization's `Home Page`. From the `Home Page` the user can either request to join the organization, view the active members in the organization. Accepted members of clubs may view and use the inter-organizational chat to message other organization members. 
 
 ## My Organizations
-Upon clicking the 'My Organizations' 'Button', the user will be routed to a page containing a list that displays the name of every on-campus organization that they have been accepted to. From this page the user can quickly navigate to their organization 'Home Pages'.
+Upon clicking the `My Organizations` `Button`, the user will be routed to a page containing a list that displays the name of every on-campus organization that they have been accepted to. From this page the user can quickly navigate to their organization `Home Pages`.
 
 ### Joining an Organization
-To join an organization, the user must send a request through the organization's 'Home Page'. The user can click the 'Request Join' 'Button' on the organization 'Home Page' to send a request to a member of the organization with 'Admin' or adequate 'Leadership Roles' within the organization. The user will be sent a message upon either request response. Upon acceptance from the organization leader, the organization's 'Home Page' link will appear in the user's 'My Organizations' tab. Upon rejection the user will be sent a rejection message. 
+To join an organization, the user must send a request through the organization's `Home Page`. The user can click the `Request Join` `Button` on the organization `Home Page` to send a request to a member of the organization with `Admin` or adequate `Leadership Roles` within the organization. The user will be sent a message upon either request response. Upon acceptance from the organization leader, the organization's `Home Page` link will appear in the user's `My Organizations` tab. Upon rejection the user will be sent a rejection message. 
 
 
