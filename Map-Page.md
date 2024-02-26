@@ -1,2 +1,5 @@
 ## Creation
-To create this page, a class for `MapPage` was created as a `Stateless Widget` and its scaffold was returned with simple text `Map Page` and color to differentiate the different pages from one another. 
+To create this page, a class for `MapPage` was created as a `Stateful Widget` and its scaffold was returned with simple text `Map Page` and color to differentiate the different pages. This page uses the Google Maps API to call a map focused on the Louisiana Tech Campus. This map contains a few key areas around campus and their names.
+
+## User Guide
+To navigate to the Map Page, use the map icon in the Navigation Bar. This opens up the Map page where it will display the area around the LA Tech campus. The user can hit the location button to retrieve their current location from Google Maps. With this, they can find their way to specific buildings around campus. This also has a compass widget in the top right in which the user can orientate themselves on the map
