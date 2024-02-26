@@ -19,5 +19,11 @@ In the `Edit Profile` page, the user can change their information as needed and 
 
 The User info will be saved and reloaded on the user page when saved.
 
+The user can logout by tapping the logout icon in the top right of the page. This will bring the user back to the `Login` page.
+
+To toggle between "Tech" and "Dawg" mode, the user can tap on the slide toggle next to the logout button on the top right of the page. This will switch between the two color modes.
+
+To access the Student ID, the user will tap the credit card button on the top right of the `User Page`. This will bring up their Student ID. 
+
 ## Features
 Features include: displaying student information, ability to edit student information, and ability to save student information.
