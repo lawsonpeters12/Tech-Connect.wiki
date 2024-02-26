@@ -13,4 +13,5 @@ Upon clicking the `My Organizations` `Button`, the user will be routed to a page
 ### Joining an Organization
 To join an organization, the user must send a request through the organization's `Home Page`. The user can click the `Request Join` `Button` on the organization `Home Page` to send a request to a member of the organization with `Admin` or adequate `Leadership Roles` within the organization. The user will be sent a message upon either request response. Upon acceptance from the organization leader, the organization's `Home Page` link will appear in the user's `My Organizations` tab. Upon rejection the user will be sent a rejection message. 
 
-
+## Organization Home Page
+The `Home Page` is the landing page for specific organizations. If the user is not a member of the organization whose home page they are on, they will only be able to see a list of the members in the Organization. If the user is a member of the organization, they will be able to see a list of all the organization's members as well as an organization wide chat where members can send and receive messages.
