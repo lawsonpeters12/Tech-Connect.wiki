@@ -7,7 +7,7 @@
 The friends page allows users to see their friends and their requests and search through all users on the app.
 
 ## Tab
-Located on the Friend Page is a `TabBar` below the `AppBar`. The TabBar toggles between the user's friends and their friend request.
+Located on the Friend Page is a `TabBar` below the `AppBar`. The TabBar toggles between the user's friends and their friend request. A user requests another user to be their friend using the `Add Friend` button on the `User Page`. The email of the user will show up under the `Requests Tab`. Once accepted, the user's email will be listed under the `Friends Tab`.
 
 <img width="773" alt="image" src="https://github.com/lawsonpeters12/Tech-Connect/assets/118309614/02d182a7-b120-4fc1-9e99-b785ef8bcbcf">
 
