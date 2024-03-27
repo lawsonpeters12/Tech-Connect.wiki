@@ -21,6 +21,9 @@ If the user does not have an account, they are given the option to create one at
 ### Login button
 Whenever the user is ready to login, they can press this button. If any information is incorrect or not stored in the backend, the user will be provided with a message pop up on the screen with a description of the error.
 
+### Google Sign-in
+If the user wants to log in via Google, they can click the "Sign-in with Google" option on the bottom of the sign-in page. After they authenticate with their Google account, an account will be created for them in Tech Connect. Subsequent logins must be through Google as well to allow access to their account.
+
 ## Account Creation
 
 If the user does not have an account, they can create an account by going to the account creation page. This page prompts the user to input an email and a password into two text boxes. In addition to these two text input fields, a third is provided to allow the user to confirm that their password is typed correctly. If the user already has an account, they can return to the login page by clicking the link at the bottom of the account creation page.
