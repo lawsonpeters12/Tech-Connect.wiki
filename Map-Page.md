@@ -9,6 +9,6 @@ On initialization of the `Map Page`, the user will see their location on the map
 
 ## Polygons
 When the Map is initialized, there are parking lots at Tech that are organized based off color. The purpose of these polygons are to inform the user which parking lots are resident, commuter, or professor parking only. 
-    - Resident: Red
-    - Commuter: Yellow
-    - Professors: Blue 
+- Resident: Red
+- Commuter: Yellow
+- Professors: Blue 
