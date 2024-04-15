@@ -6,3 +6,9 @@ To navigate to the `Map Page`, use the map icon in the `Navigation Bar`. This op
 
 ## GeoFencing
 On initialization of the `Map Page`, the user will see their location on the map as a blue circle. The user's location is found using reverse geocoding and compared to important places on campus. The current place the user is in is displayed at the top of the map page. 
+
+## Polygons
+When the Map is initialized, there are parking lots at Tech that are organized based off color. The purpose of these polygons are to inform the user which parking lots are resident, commuter, or professor parking only. 
+    * Resident: Red
+    * Commuter: Yellow
+    * Professors: Blue 
