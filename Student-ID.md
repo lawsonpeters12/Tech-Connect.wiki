@@ -13,7 +13,7 @@ To access their ID, users will need to navigate to their "User" page. Next, they
 ![image](https://github.com/lawsonpeters12/Tech-Connect/assets/42976479/59f1b887-a1b7-4a22-9414-42760d6a50ba)
 
 ## Adding ID
-Whenever a student first enters the ID page, they will have the option to scan their Student ID into Tech Connect's database. When they do so, the next time they enter the ID page, they will be able to [scan it](#scanning-id).
+Whenever a student first enters the ID page, they will have the option to scan their student ID into Tech Connect's database. In order to store their ID, the user will have to tap a compatible NFC device to the back of their phone. This will send the NFCA data of the card to the user's information in the Tech Connect database. After an ID has been added, the user must refresh the page by pressing the back button and returning to the page. They will now be able to [scan it](#scanning-id) at any time.
 
 ## Scanning ID
-To scan an ID, the user must first gain access to their ID card page as detailed in (#id-access). Next, the user must hold their phone up to a valid NFC reader.
+Whenever a student has an ID attached to Tech Connect, entering the ID page will automatically begin transmitting their student ID's data. The user's phone will need to be tapped against an NFC point to transmit their data. This would theoretically allow for payments at university restaurants/markets and scanning into buildings around campus.
