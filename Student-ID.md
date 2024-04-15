@@ -1,6 +1,6 @@
 Login & Registration
 ## Introduction
-Tech Connect will allow a user to store their student IDs in the app to allow for easy access to their ID without having the physical version on hand. This is made possible through a Flutter package called `flutter_nfc_kit`
+Tech Connect will allow a user to store their student IDs in the app to allow for easy access to their ID without having the physical version on hand. This is made possible through a Flutter package called `nfc_manager`
 
 ## Table of Contents
 1. [ID Access](#id-access)
