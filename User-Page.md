@@ -4,15 +4,15 @@ To establish the `UserPage`, a `StatelessWidget` class was crafted. It returned 
 ## User Guide
 Navigate to the User Page by selecting the user icon located at the bottom-left of the navigation bar.
 
-### User Page
+![image](https://github.com/lawsonpeters12/Tech-Connect/assets/77171786/75e53eb3-6e93-4f71-b218-bb9ad552d363)
 
 Within this interface, users can view and edit their Picture, Name, Major, Email, Bio, and Friends. Clicking the profile picture directs users to the Edit Profile page.
 
-### Edit Profile Page
+![Screenshot 2024-02-02 1255282](https://github.com/lawsonpeters12/Tech-Connect/assets/77171786/ff8b8a96-2533-4c81-9367-f7e4a6115a5f)
 
 In the Edit Profile page, users can modify their information and save changes using the designated button.
 
-### Edit Profile Page
+![Screenshot 2024-02-02 1259572](https://github.com/lawsonpeters12/Tech-Connect/assets/77171786/6a5545eb-22d0-44af-8752-c7136e0d5f93)
 
 The updated user information is then saved and reflected on the main User Page.
 
