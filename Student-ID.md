@@ -17,3 +17,4 @@ Whenever a student first enters the ID page, they will have the option to scan t
 
 ## Scanning ID
 Whenever a student has an ID attached to Tech Connect, entering the ID page will automatically begin transmitting their student ID's data. The user's phone will need to be tapped against an NFC point to transmit their data. This would theoretically allow for payments at university restaurants/markets and scanning into buildings around campus.
+![Screenshot_20240415-132621](https://github.com/lawsonpeters12/Tech-Connect/assets/42976479/58ce09a9-4794-4665-91ac-95200e41fec9)
