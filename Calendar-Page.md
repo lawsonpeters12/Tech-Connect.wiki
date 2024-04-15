@@ -11,9 +11,11 @@ The `CalendarPage` widget is designed to display a calendar interface where user
 ### Dyanmic Calendar Display
 Renders a calendar interface using the `table_calendar` package.
 Supports navigation between months and selecting specific dates.
+
 ###Event Management
 Allows users to add events to specific dates.
 Displays added events and provides the ability to delete them.
+
 ###Dark Mode Support
 Dynamically adjusts the color scheme based on user preference stored in `SharedPreferences`.
 
