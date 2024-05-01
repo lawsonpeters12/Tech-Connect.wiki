@@ -23,3 +23,17 @@ To join an organization, the user must send a request through the organization's
 ### Organization Events 
 Organization events are displayed on the organization homepage with the name of the event. Upon clicking the event the user will be shown a menu with the name, location, time, and date of the event. The user can also sign in to an event if the event is currently taking place and sign out after signing in. 
 
+### Members List
+In the navigation bar is a button that upon being pressed, displays a list of all the members of the organization. The list gives further details of  each user, providing their name, email, major, and role in the organization. Also displayed in brackets next to the members' names is the number of volunteer hours they have. A member's volunteer hours are calculated based on timestamps recorded upon pressing the sign in and sign out buttons. If the user presses the name of a member in the list, they will be routed to the other user's profile page. 
+
+## Admin Privileges
+Admin is a special role within an organization that can only be granted to a user from a developer. There are a few features of the organization that only an admin can perform. 
+
+### View & Accept/Deny Join Request
+As an admin, a button is displayed under the organization's about section on the home page. This button is labeled View join requests, and the admin is shown a list of all other users who have requested member access to the organization. From this list the admin may choose to accept or deny the join request by pressing the check button or X button respectively. 
+
+### Adding Events
+
+
+ 
+
