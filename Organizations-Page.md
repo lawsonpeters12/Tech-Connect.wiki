@@ -33,6 +33,7 @@ Admin is a special role within an organization that can only be granted to a use
 As an admin, a button is displayed under the organization's about section on the home page. This button is labeled View join requests, and the admin is shown a list of all other users who have requested member access to the organization. From this list the admin may choose to accept or deny the join request by pressing the check button or X button respectively. 
 
 ### Adding Events
+An admin can also see another button under the view join requests button, which is labeled add event. Upon the admin pressing this button, they are brought to a screen and prompted with text fields for details of the event. Specifically, they are expected to provide the name, location, date, and time of the event. Clicking save will append an event button correlating to the event on the organization's home page. 
 
 
  
